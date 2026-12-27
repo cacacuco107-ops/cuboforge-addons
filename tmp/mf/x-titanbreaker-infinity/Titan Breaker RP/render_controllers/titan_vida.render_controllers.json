@@ -1,0 +1,177 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.tb_barra": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.tb_b0",
+      "Texture.tb_b1",
+      "Texture.tb_b2",
+      "Texture.tb_b3",
+      "Texture.tb_b4",
+      "Texture.tb_b5",
+      "Texture.tb_b6",
+      "Texture.tb_b7",
+      "Texture.tb_b8",
+      "Texture.tb_b9",
+      "Texture.tb_b10"
+     ]
+    }
+   },
+   "geometry": "Geometry.tb_vida",
+   "materials": [
+    {
+     "*": "Material.tb_vida"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(math.ceil(q.health / math.max(q.max_health, 1) * 10), 0, 10)]"
+   ],
+   "part_visibility": [
+    {
+     "*": false
+    },
+    {
+     "tb_barra": "v.tb_ver"
+    }
+   ],
+   "ignore_lighting": true
+  },
+  "controller.render.tb_corazon": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.tb_corazon"
+     ]
+    }
+   },
+   "geometry": "Geometry.tb_vida",
+   "materials": [
+    {
+     "*": "Material.tb_vida"
+    }
+   ],
+   "textures": [
+    "Array.t[0]"
+   ],
+   "part_visibility": [
+    {
+     "*": false
+    },
+    {
+     "tb_corazon": "v.tb_ver"
+    }
+   ],
+   "ignore_lighting": true
+  },
+  "controller.render.tb_d1": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.tb_n0",
+      "Texture.tb_n1",
+      "Texture.tb_n2",
+      "Texture.tb_n3",
+      "Texture.tb_n4",
+      "Texture.tb_n5",
+      "Texture.tb_n6",
+      "Texture.tb_n7",
+      "Texture.tb_n8",
+      "Texture.tb_n9"
+     ]
+    }
+   },
+   "geometry": "Geometry.tb_vida",
+   "materials": [
+    {
+     "*": "Material.tb_vida"
+    }
+   ],
+   "textures": [
+    "Array.t[math.mod(math.floor(v.tb_h / math.pow(10, math.max(v.tb_c - 1, 0))), 10)]"
+   ],
+   "part_visibility": [
+    {
+     "*": false
+    },
+    {
+     "tb_d1": "v.tb_ver && v.tb_c >= 1"
+    }
+   ],
+   "ignore_lighting": true
+  },
+  "controller.render.tb_d2": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.tb_n0",
+      "Texture.tb_n1",
+      "Texture.tb_n2",
+      "Texture.tb_n3",
+      "Texture.tb_n4",
+      "Texture.tb_n5",
+      "Texture.tb_n6",
+      "Texture.tb_n7",
+      "Texture.tb_n8",
+      "Texture.tb_n9"
+     ]
+    }
+   },
+   "geometry": "Geometry.tb_vida",
+   "materials": [
+    {
+     "*": "Material.tb_vida"
+    }
+   ],
+   "textures": [
+    "Array.t[math.mod(math.floor(v.tb_h / math.pow(10, math.max(v.tb_c - 2, 0))), 10)]"
+   ],
+   "part_visibility": [
+    {
+     "*": false
+    },
+    {
+     "tb_d2": "v.tb_ver && v.tb_c >= 2"
+    }
+   ],
+   "ignore_lighting": true
+  },
+  "controller.render.tb_d3": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.tb_n0",
+      "Texture.tb_n1",
+      "Texture.tb_n2",
+      "Texture.tb_n3",
+      "Texture.tb_n4",
+      "Texture.tb_n5",
+      "Texture.tb_n6",
+      "Texture.tb_n7",
+      "Texture.tb_n8",
+      "Texture.tb_n9"
+     ]
+    }
+   },
+   "geometry": "Geometry.tb_vida",
+   "materials": [
+    {
+     "*": "Material.tb_vida"
+    }
+   ],
+   "textures": [
+    "Array.t[math.mod(math.floor(v.tb_h / math.pow(10, math.max(v.tb_c - 3, 0))), 10)]"
+   ],
+   "part_visibility": [
+    {
+     "*": false
+    },
+    {
+     "tb_d3": "v.tb_ver && v.tb_c >= 3"
+    }
+   ],
+   "ignore_lighting": true
+  }
+ }
+}

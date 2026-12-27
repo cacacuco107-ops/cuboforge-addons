@@ -1,0 +1,26 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.titan_vida.mirar": {
+   "loop": true,
+   "bones": {
+    "tb_vida": {
+     "position": [
+      0,
+      "v.tb_y",
+      0
+     ],
+     "rotation": [
+      "q.rotation_to_camera(0)",
+      "q.rotation_to_camera(1) - q.body_y_rotation",
+      0
+     ]
+    }
+   }
+  },
+  "animation.titan_vida.nada": {
+   "loop": true,
+   "animation_length": 0.5
+  }
+ }
+}

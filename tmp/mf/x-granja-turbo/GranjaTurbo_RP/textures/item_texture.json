@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "granja",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "granja_menu": {
+      "textures": "textures/granja/control"
+    }
+  }
+}

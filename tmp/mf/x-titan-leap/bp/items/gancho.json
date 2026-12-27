@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "titan:gancho",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "titan_gancho",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

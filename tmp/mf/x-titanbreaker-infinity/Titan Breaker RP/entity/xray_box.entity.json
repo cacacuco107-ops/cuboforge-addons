@@ -1,0 +1,75 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_box",
+      "materials": {
+        "default": "titan_xray",
+        "halo": "titan_xray_halo",
+        "icono": "titan_xray"
+      },
+      "textures": {
+        "diamante": "textures/titan_xray/diamante",
+        "debris": "textures/titan_xray/debris",
+        "esmeralda": "textures/titan_xray/esmeralda",
+        "oro": "textures/titan_xray/oro",
+        "hierro": "textures/titan_xray/hierro",
+        "redstone": "textures/titan_xray/redstone",
+        "lapis": "textures/titan_xray/lapis",
+        "cobre": "textures/titan_xray/cobre",
+        "carbon": "textures/titan_xray/carbon",
+        "cuarzo": "textures/titan_xray/cuarzo",
+        "spawner": "textures/titan_xray/spawner",
+        "cofre": "textures/titan_xray/cofre",
+        "hostil": "textures/titan_xray/hostil",
+        "pacifico": "textures/titan_xray/pacifico",
+        "jugador": "textures/titan_xray/jugador",
+        "halo_diamante": "textures/titan_xray/halo_diamante",
+        "halo_debris": "textures/titan_xray/halo_debris",
+        "halo_esmeralda": "textures/titan_xray/halo_esmeralda",
+        "halo_oro": "textures/titan_xray/halo_oro",
+        "halo_hierro": "textures/titan_xray/halo_hierro",
+        "halo_redstone": "textures/titan_xray/halo_redstone",
+        "halo_lapis": "textures/titan_xray/halo_lapis",
+        "halo_cobre": "textures/titan_xray/halo_cobre",
+        "halo_carbon": "textures/titan_xray/halo_carbon",
+        "halo_cuarzo": "textures/titan_xray/halo_cuarzo",
+        "halo_spawner": "textures/titan_xray/halo_spawner",
+        "halo_cofre": "textures/titan_xray/halo_cofre",
+        "halo_hostil": "textures/titan_xray/halo_hostil",
+        "halo_pacifico": "textures/titan_xray/halo_pacifico",
+        "halo_jugador": "textures/titan_xray/halo_jugador",
+        "icono_diamante": "textures/items/diamond",
+        "icono_debris": "textures/items/netherite_scrap",
+        "icono_esmeralda": "textures/items/emerald",
+        "icono_oro": "textures/items/gold_ingot",
+        "icono_hierro": "textures/items/iron_ingot",
+        "icono_redstone": "textures/items/redstone_dust",
+        "icono_lapis": "textures/items/dye_powder_blue",
+        "icono_cobre": "textures/items/copper_ingot",
+        "icono_carbon": "textures/items/coal",
+        "icono_cuarzo": "textures/items/quartz",
+        "icono_spawner": "textures/items/ender_eye",
+        "icono_cofre": "textures/items/minecart_chest"
+      },
+      "geometry": {
+        "default": "geometry.titan_xray_box"
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_halo",
+        "controller.render.titan_xray_box",
+        "controller.render.titan_xray_icono"
+      ],
+      "animations": {
+        "talla": "animation.titan_xray.talla",
+        "camara": "animation.titan_xray.camara"
+      },
+      "scripts": {
+        "animate": [
+          "talla",
+          "camara"
+        ]
+      }
+    }
+  }
+}

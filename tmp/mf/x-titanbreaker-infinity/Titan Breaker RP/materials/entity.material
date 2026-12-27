@@ -1,0 +1,23 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "titan_xray:entity_alphatest": {
+      "+states": [
+        "DisableDepthWrite"
+      ],
+      "depthFunc": "Always"
+    },
+    "titan_xray_halo:entity_alphablend": {
+      "+states": [
+        "DisableDepthWrite"
+      ],
+      "depthFunc": "Always"
+    },
+    "titan_xray_real:entity_alphatest_one_sided": {
+      "depthFunc": "Always"
+    },
+    "titan_xray_opaco:entity": {
+      "depthFunc": "Always"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_wolf",
+      "materials": {
+        "default": "titan_xray_real"
+      },
+      "textures": {
+        "default": "textures/entity/wolf/wolf"
+      },
+      "geometry": {
+        "default": "geometry.wolf"
+      },
+      "animations": {
+        "andar": "animation.titan_mob.andar",
+        "wolf_setup": "animation.wolf.setup"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')",
+        "animate": [
+          "andar",
+          "wolf_setup"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

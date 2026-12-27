@@ -1,0 +1,114 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:sniffer",
+   "materials": {
+    "default": "sniffer",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/sniffer/sniffer",
+    "baby": "textures/entity/sniffer/snifflet",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.moving = math.min(1.0, query.modified_move_speed * 10);",
+     "v.tb_y = 32.0;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ],
+    "scale": "query.is_baby ? (1 / 0.45) : 1.0"
+   },
+   "geometry": {
+    "default": "geometry.sniffer",
+    "baby": "geometry.sniffer.baby",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "animations": {
+    "baby_transform": "animation.sniffer.baby_transform",
+    "walk": "animation.sniffer.walk",
+    "look_at_target": "animation.common.look_at_target",
+    "sniffsniff": "animation.sniffer.sniffsniff",
+    "long_sniff": "animation.sniffer.longsniff",
+    "search": "animation.sniffer.search",
+    "dig": "animation.sniffer.dig",
+    "stand_up": "animation.sniffer.stand_up",
+    "feeling_happy": "animation.sniffer.feeling_happy",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "animation_controllers": [
+    {
+     "general": "controller.animation.sniffer.general"
+    },
+    {
+     "walk": "controller.animation.sniffer.walk"
+    },
+    {
+     "sniffsniff": "controller.animation.sniffer.sniffsniff"
+    },
+    {
+     "long_sniff": "controller.animation.sniffer.long_sniff"
+    },
+    {
+     "search": "controller.animation.sniffer.search"
+    },
+    {
+     "dig": "controller.animation.sniffer.dig"
+    },
+    {
+     "stand_up": "controller.animation.sniffer.stand_up"
+    },
+    {
+     "feeling_happy": "controller.animation.sniffer.feeling_happy"
+    },
+    {
+     "tb_vida_c": "controller.animation.titan_vida"
+    }
+   ],
+   "render_controllers": [
+    "controller.render.sniffer.v2",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "spawn_egg": {
+    "texture": "spawn_egg_sniffer"
+   },
+   "sound_effects": {
+    "drop_seed": "mob.sniffer.drop_seed",
+    "sniffsniff": "mob.sniffer.sniffsniff",
+    "searching": "mob.sniffer.searching",
+    "long_sniff": "mob.sniffer.long_sniff",
+    "digging": "mob.sniffer.digging",
+    "stand_up": "mob.sniffer.stand_up",
+    "happy": "mob.sniffer.happy"
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Mi Aldea Viva RP v1.6.0",
+  "description": "Menú azul marino.",
+  "uuid": "6899450b-b028-4904-a011-8c7a31920e01",
+  "version": [
+   1,
+   6,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   50
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "f690b4c8-a1c8-4e83-9da6-d54a1b1cf55c",
+   "version": [
+    1,
+    6,
+    0
+   ]
+  }
+ ]
+}

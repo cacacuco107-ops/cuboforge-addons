@@ -1,0 +1,48 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Eternal Companions",
+    "description": "Lobos y gatos inmortales, niveles, armaduras de lobo con ataques especiales, gatos cazacreepers y libro de configuracion.",
+    "uuid": "f9b22a82-3486-44f6-bce0-f02eb1aff009",
+    "version": [1, 4, 3],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "3077fcd9-ef84-4043-9332-240e1f8d2548",
+      "version": [1, 4, 3]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "17fa17ac-6aa4-4f97-9646-4c76fc17eb50",
+      "version": [1, 4, 3],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.16.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
+    },
+    {
+      "uuid": "476d5b0d-19df-430a-89c0-58763d51f36f",
+      "version": [1, 4, 3]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "SrAlvarezx8"
+    ],
+    "product_type": "addon"
+  }
+}

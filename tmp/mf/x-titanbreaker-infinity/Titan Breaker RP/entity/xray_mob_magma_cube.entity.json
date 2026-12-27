@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_magma_cube",
+      "materials": {
+        "default": "titan_xray_real"
+      },
+      "textures": {
+        "default": "textures/entity/slime/magmacube_v2"
+      },
+      "geometry": {
+        "default": "geometry.magma_cube_v2"
+      },
+      "animations": {
+        "andar": "animation.titan_mob.andar"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')",
+        "animate": [
+          "andar"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

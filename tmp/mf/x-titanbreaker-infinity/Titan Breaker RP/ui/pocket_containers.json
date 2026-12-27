@@ -1,0 +1,38 @@
+{
+  "namespace": "pocket_containers",
+  "panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "titan_ap_up_v@titan_ap.up_pocket": {}
+          },
+          {
+            "titan_ap_glow_up@titan_ap.glow_up_pocket": {}
+          },
+          {
+            "titan_ap_down_v@titan_ap.down_pocket": {}
+          },
+          {
+            "titan_ap_glow_down@titan_ap.glow_down_pocket": {}
+          }
+        ]
+      }
+    ],
+    "$titan_ap_chest|default": false
+  },
+  "small_chest_panel": {
+    "$titan_ap_chest": true,
+    "$titan_ap_active": true,
+    "$titan_ap_up_src": "titan_ap_up_v",
+    "$titan_ap_down_src": "titan_ap_down_v"
+  },
+  "large_chest_panel": {
+    "$titan_ap_chest": true,
+    "$titan_ap_active": true,
+    "$titan_ap_up_src": "titan_ap_up_v",
+    "$titan_ap_down_src": "titan_ap_down_v"
+  }
+}

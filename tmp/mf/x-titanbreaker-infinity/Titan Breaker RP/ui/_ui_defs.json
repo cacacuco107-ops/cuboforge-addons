@@ -1,0 +1,6 @@
+{
+  "ui_defs": [
+    "ui/titan_auto_place.json",
+    "ui/titan_quick_craft.json"
+  ]
+}

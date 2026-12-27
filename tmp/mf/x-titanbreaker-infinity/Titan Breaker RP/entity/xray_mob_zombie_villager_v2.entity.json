@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_zombie_villager_v2",
+      "materials": {
+        "default": "titan_xray_real"
+      },
+      "textures": {
+        "default": "textures/entity/zombie_villager2/zombie-villager"
+      },
+      "geometry": {
+        "default": "geometry.zombie.villager_v2"
+      },
+      "animations": {
+        "andar": "animation.titan_mob.andar",
+        "zombi": "animation.titan_mob.zombi"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')",
+        "animate": [
+          "andar",
+          "zombi"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

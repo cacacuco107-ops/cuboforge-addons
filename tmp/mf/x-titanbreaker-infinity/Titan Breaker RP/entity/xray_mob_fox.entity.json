@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_fox",
+      "materials": {
+        "default": "titan_xray_real"
+      },
+      "textures": {
+        "default": "textures/entity/fox/fox"
+      },
+      "geometry": {
+        "default": "geometry.fox"
+      },
+      "animations": {
+        "andar": "animation.titan_mob.andar",
+        "setup": "animation.fox.setup"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')",
+        "animate": [
+          "andar",
+          "setup"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

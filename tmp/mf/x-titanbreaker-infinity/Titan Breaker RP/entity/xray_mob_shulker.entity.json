@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_shulker",
+      "materials": {
+        "default": "titan_xray_real"
+      },
+      "textures": {
+        "default": "textures/entity/shulker/shulker_undyed"
+      },
+      "geometry": {
+        "default": "geometry.shulker.v1.8"
+      },
+      "animations": {
+        "andar": "animation.titan_mob.andar"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')",
+        "animate": [
+          "andar"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

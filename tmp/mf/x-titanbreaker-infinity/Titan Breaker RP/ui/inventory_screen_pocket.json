@@ -1,0 +1,53 @@
+{
+  "namespace": "crafting_pocket",
+  "hotbar_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "titan_ap_up_v@titan_ap.up_invpocket": {}
+          },
+          {
+            "titan_ap_glow_up@titan_ap.glow_up_invpocket": {}
+          },
+          {
+            "titan_ap_down_v@titan_ap.down_invpocket": {}
+          },
+          {
+            "titan_ap_glow_down@titan_ap.glow_down_invpocket": {}
+          }
+        ]
+      }
+    ]
+  },
+  "crafting_arrow_down": {
+    "controls": [
+      {
+        "quick_craft_button@titan_qc.quick_craft_button": {
+          "size": [
+            40,
+            40
+          ],
+          "offset": [
+            10,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "inventory_screen_pocket": {
+    "$titan_ap_inv": true,
+    "$titan_ap_active": true,
+    "$titan_ap_up_src": "titan_ap_up_v",
+    "$titan_ap_down_src": "titan_ap_down_v"
+  },
+  "crafting_screen_pocket": {
+    "$titan_ap_inv": true,
+    "$titan_ap_active": true,
+    "$titan_ap_up_src": "titan_ap_up_v",
+    "$titan_ap_down_src": "titan_ap_down_v"
+  }
+}

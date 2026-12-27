@@ -1,0 +1,22 @@
+{
+  "namespace": "common",
+  "container_item": {
+    "$titan_ap_active|default": false,
+    "$titan_ap_inv|default": false,
+    "$item_collection_name|default": "",
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "titan_ap_ref_up@titan_ap.slot_ref_up": {}
+          },
+          {
+            "titan_ap_ref_down@titan_ap.slot_ref_down": {}
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:goat",
+   "materials": {
+    "default": "goat",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/goat/goat",
+    "baby": "textures/entity/goat/goat_baby",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "geometry": {
+    "default": "geometry.goat",
+    "baby": "geometry.goat.baby",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "spawn_egg": {
+    "texture": "spawn_egg_goat"
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.tcos_right_side = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+     "variable.tcos_left_side = -variable.tcos_right_side;",
+     "variable.attack_head_rot =  Math.sin(variable.attack_time * 180.0) * -37.3;",
+     "variable.ram_head_rot = Math.sin(variable.should_bow_head * 90.0) * 37.3;",
+     "v.tb_y = 24.8;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ],
+    "animate": [
+     "walk",
+     "look_at_target",
+     {
+      "attack": "variable.has_target && variable.attack_time >= 0.0"
+     },
+     "ram_attack",
+     "tb_vida"
+    ],
+    "scale": "query.is_baby ? 2.0 : 1.0"
+   },
+   "animations": {
+    "walk": "animation.goat.walk",
+    "look_at_target": "animation.goat.look_at_target",
+    "attack": "animation.goat.attack",
+    "ram_attack": "animation.goat.ram_attack",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "render_controllers": [
+    "controller.render.goat.v2",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ]
+  }
+ }
+}

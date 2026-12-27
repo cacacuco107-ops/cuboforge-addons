@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_cofre_chest",
+      "materials": {
+        "default": "titan_xray_real"
+      },
+      "textures": {
+        "default": "textures/entity/chest/normal"
+      },
+      "geometry": {
+        "default": "geometry.titan_cofre"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')"
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

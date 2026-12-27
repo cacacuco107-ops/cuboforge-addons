@@ -1,0 +1,29 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.titan_cuerda.estirar": {
+      "loop": true,
+      "bones": {
+        "giro": {
+          "rotation": [
+            0,
+            "q.property('titan:giro') - q.body_y_rotation",
+            0
+          ]
+        },
+        "tramo": {
+          "rotation": [
+            "q.property('titan:incl')",
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            "q.property('titan:largo')"
+          ]
+        }
+      }
+    }
+  }
+}

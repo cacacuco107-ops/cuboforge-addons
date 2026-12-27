@@ -1,0 +1,36 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.titan_xray.talla": {
+      "loop": true,
+      "bones": {
+        "caja": {
+          "scale": [
+            "q.property('titan:ancho')",
+            "q.property('titan:alto')",
+            "q.property('titan:ancho')"
+          ]
+        }
+      }
+    },
+    "animation.titan_xray.camara": {
+      "loop": true,
+      "bones": {
+        "halo": {
+          "rotation": [
+            "q.rotation_to_camera(0)",
+            "q.rotation_to_camera(1) - q.body_y_rotation",
+            0
+          ]
+        },
+        "icono": {
+          "rotation": [
+            "q.rotation_to_camera(0)",
+            "q.rotation_to_camera(1) - q.body_y_rotation",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

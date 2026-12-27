@@ -1,0 +1,271 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.sa.cat.loaf": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "backlegl": {
+          "position": [
+            0,
+            -0.7,
+            0
+          ],
+          "rotation": [
+            -22.92,
+            0,
+            0
+          ]
+        },
+        "backlegr": {
+          "position": [
+            0.1,
+            -1.2,
+            0
+          ],
+          "rotation": [
+            28.65,
+            0,
+            -28.65
+          ]
+        },
+        "body": {
+          "position": [
+            0,
+            -4,
+            0
+          ]
+        },
+        "head": {
+          "position": [
+            -0.1,
+            0,
+            -0.5
+          ],
+          "rotation": [
+            -10,
+            0,
+            0
+          ]
+        },
+        "tail1": {
+          "rotation": [
+            -20,
+            0,
+            0
+          ]
+        },
+        "tail2": {
+          "rotation": [
+            -40,
+            0,
+            0
+          ]
+        },
+        "frontlegl": {
+          "position": [
+            0,
+            -1,
+            -1.5
+          ],
+          "rotation": [
+            -72.81,
+            0,
+            0
+          ]
+        },
+        "frontlegr": {
+          "position": [
+            0.2,
+            -0.9,
+            0
+          ],
+          "rotation": [
+            -30,
+            0,
+            -14.46
+          ]
+        }
+      }
+    },
+    "animation.sa.cat.sleep": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "backlegl": {
+          "position": [
+            0,
+            -0.7,
+            0
+          ],
+          "rotation": [
+            -22.92,
+            0,
+            0
+          ]
+        },
+        "backlegr": {
+          "position": [
+            0.1,
+            -1.2,
+            0
+          ],
+          "rotation": [
+            28.65,
+            0,
+            -28.65
+          ]
+        },
+        "body": {
+          "position": [
+            0,
+            -4.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        "head": {
+          "position": [
+            -0.1,
+            0,
+            -0.5
+          ],
+          "rotation": [
+            -10,
+            75.81,
+            0
+          ]
+        },
+        "tail1": {
+          "rotation": [
+            -33.84,
+            0,
+            0
+          ]
+        },
+        "tail2": {
+          "rotation": [
+            -68.92,
+            0,
+            0
+          ]
+        },
+        "frontlegl": {
+          "position": [
+            0,
+            -1,
+            -1.5
+          ],
+          "rotation": [
+            -72.81,
+            0,
+            0
+          ]
+        },
+        "frontlegr": {
+          "position": [
+            0.2,
+            -0.9,
+            0
+          ],
+          "rotation": [
+            -30,
+            0,
+            -14.46
+          ]
+        }
+      }
+    },
+    "animation.sa.cat.biscuits": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "backlegl": {
+          "position": [
+            0,
+            -0.7,
+            0
+          ],
+          "rotation": [
+            -22.92,
+            0,
+            0
+          ]
+        },
+        "backlegr": {
+          "position": [
+            0.1,
+            -1.2,
+            0
+          ],
+          "rotation": [
+            28.65,
+            0,
+            -28.65
+          ]
+        },
+        "body": {
+          "position": [
+            0,
+            -4,
+            0
+          ]
+        },
+        "head": {
+          "position": [
+            -0.1,
+            0,
+            -0.5
+          ],
+          "rotation": [
+            "-10 + math.sin(query.anim_time * 720) * 3",
+            0,
+            0
+          ]
+        },
+        "tail1": {
+          "rotation": [
+            -20,
+            0,
+            0
+          ]
+        },
+        "tail2": {
+          "rotation": [
+            -40,
+            0,
+            0
+          ]
+        },
+        "frontlegl": {
+          "position": [
+            0,
+            -1,
+            -1.5
+          ],
+          "rotation": [
+            "-72.81 + math.sin(query.anim_time * 720) * 22",
+            0,
+            0
+          ]
+        },
+        "frontlegr": {
+          "position": [
+            0.2,
+            -0.9,
+            0
+          ],
+          "rotation": [
+            "-30 + math.sin(query.anim_time * 720 + 180) * 22",
+            0,
+            -14.46
+          ]
+        }
+      }
+    }
+  }
+}

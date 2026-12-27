@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Nunca Perdido RP",
+  "description": "Luz, guías y tumba",
+  "uuid": "11772c57-12f2-440b-8d81-7cc9dd069daa",
+  "version": [
+   1,
+   7,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   30
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "1662fbe2-88cd-4bc8-bd4c-1863f1030d10",
+   "version": [
+    1,
+    7,
+    0
+   ]
+  }
+ ]
+}

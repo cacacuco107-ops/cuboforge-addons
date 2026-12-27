@@ -1,0 +1,119 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.titan_alas",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 6,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "name": "ala_der",
+          "parent": "body",
+          "pivot": [
+            1,
+            20,
+            3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1,
+                8,
+                3
+              ],
+              "size": [
+                26,
+                26,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    32,
+                    32
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    32,
+                    0
+                  ],
+                  "uv_size": [
+                    -32,
+                    32
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "ala_izq",
+          "parent": "body",
+          "pivot": [
+            -1,
+            20,
+            3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -27,
+                8,
+                3
+              ],
+              "size": [
+                26,
+                26,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    32,
+                    0
+                  ],
+                  "uv_size": [
+                    -32,
+                    32
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    32,
+                    32
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

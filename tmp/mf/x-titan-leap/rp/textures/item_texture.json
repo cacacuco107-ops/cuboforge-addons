@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "titan",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "titan_gancho": {
+      "textures": "textures/items/gancho"
+    },
+    "titan_alas": {
+      "textures": "textures/items/alas"
+    }
+  }
+}

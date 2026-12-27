@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:cuerda",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/models/cuerda"
+      },
+      "geometry": {
+        "default": "geometry.titan_cuerda"
+      },
+      "animations": {
+        "estirar": "animation.titan_cuerda.estirar"
+      },
+      "scripts": {
+        "animate": [
+          "estirar"
+        ],
+        "should_update_bones_and_effects_offscreen": true
+      },
+      "render_controllers": [
+        "controller.render.titan_alas"
+      ]
+    }
+  }
+}

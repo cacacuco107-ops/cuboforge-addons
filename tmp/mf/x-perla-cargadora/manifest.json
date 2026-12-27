@@ -1,0 +1,62 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Perla Cargadora",
+    "description": "Las perlas de ender mantienen cargados los chunks cercanos mientras están en vuelo. Elige el radio en los ajustes del paquete.",
+    "uuid": "98cb1ab6-3517-4a62-b01e-52079dc00422",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      50
+    ]
+  },
+  "metadata": {
+    "authors": [
+      "DiegoAlvarezx8"
+    ],
+    "product_type": "addon"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "553dab77-8322-4f84-8e91-367272e72053",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "radius_6",
+      "name": "6 — 13×13 chunks §e(may cause lag)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "radius_5",
+      "name": "5 — 11×11 chunks §e(may cause lag)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "radius_4",
+      "name": "4 — 9×9 chunks §e(may cause lag)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "radius_3",
+      "name": "3 — 7×7 chunks §e(may cause lag)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "radius_2",
+      "name": "2 — 5×5 chunks",
+      "memory_tier": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Eternal Companions RP",
+    "description": "Texturas y textos de Eternal Companions",
+    "uuid": "476d5b0d-19df-430a-89c0-58763d51f36f",
+    "version": [1, 4, 3],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d882259c-8c52-47ee-8c4b-c94cbaf26c68",
+      "version": [1, 4, 3]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "SrAlvarezx8"
+    ],
+    "product_type": "addon"
+  }
+}

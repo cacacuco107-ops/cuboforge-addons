@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Titan Leap: Saltos Épicos",
+    "description": "Recursos de Titan Leap",
+    "uuid": "8d396a3e-73b4-4f76-a61f-9217c86068ea",
+    "version": [
+      6,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      40
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ea1a5603-db29-4dfb-9b13-bce21e68540b",
+      "version": [
+        6,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  }
+}

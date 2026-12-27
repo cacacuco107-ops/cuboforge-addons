@@ -1,0 +1,82 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:ravager",
+   "textures": {
+    "default": "textures/entity/illager/ravager",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "materials": {
+    "default": "ravager",
+    "tb_vida": "entity_alphatest"
+   },
+   "geometry": {
+    "default": "geometry.ravager",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "render_controllers": [
+    "controller.render.ravager",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "spawn_egg": {
+    "texture": "spawn_egg_ravager"
+   },
+   "animations": {
+    "walk": "animation.ravager.walk",
+    "look_at_target": "animation.common.look_at_target",
+    "idle_mouth": "animation.ravager.idle_mouth",
+    "stunned": "animation.ravager.stunned",
+    "roaring": "animation.ravager.roaring",
+    "move": "controller.animation.ravager.move",
+    "head": "controller.animation.ravager.head_movement",
+    "biting": "animation.ravager.biting",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.roar_length = 1.0;",
+     "variable.bite_anim_duration = 0.75f;",
+     "variable.bite_neck_length = 10;",
+     "v.tb_y = 39.2;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ],
+    "animate": [
+     "move",
+     "head",
+     "tb_vida"
+    ]
+   },
+   "particle_effects": {
+    "stun_particles": "minecraft:stunned_emitter"
+   }
+  }
+ }
+}

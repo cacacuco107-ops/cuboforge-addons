@@ -1,0 +1,48 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Titan Leap: Saltos Épicos",
+    "description": "Salta, escala, usa el gancho y vuela.",
+    "uuid": "0cb0286d-0fe1-461b-a18b-4dfa7ff8dcae",
+    "version": [
+      6,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      40
+    ]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "411d1b69-e8e7-4b5f-853d-84ca1f4ff3a2",
+      "version": [
+        6,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.7.0"
+    },
+    {
+      "uuid": "8d396a3e-73b4-4f76-a61f-9217c86068ea",
+      "version": [
+        6,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  }
+}

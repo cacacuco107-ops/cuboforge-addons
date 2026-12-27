@@ -1,0 +1,75 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:snow_golem",
+   "min_engine_version": "1.8.0",
+   "materials": {
+    "default": "snow_golem",
+    "head": "snow_golem_pumpkin",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/snow_golem",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "geometry": {
+    "default": "geometry.snowgolem.v1.8",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "animations": {
+    "move": "animation.snowgolem.move.v1.8",
+    "look_at_target": "animation.common.look_at_target",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "animation_controllers": [
+    {
+     "move": "controller.animation.snowgolem.move.v1.8"
+    },
+    {
+     "tb_vida_c": "controller.animation.titan_vida"
+    }
+   ],
+   "render_controllers": [
+    "controller.render.snowgolem",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "spawn_egg": {
+    "texture": "spawn_egg_snow_golem"
+   },
+   "scripts": {
+    "pre_animation": [
+     "v.tb_y = 32.8;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ]
+   }
+  }
+ }
+}

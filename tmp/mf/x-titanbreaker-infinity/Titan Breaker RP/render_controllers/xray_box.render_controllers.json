@@ -1,0 +1,125 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.titan_xray_box": {
+      "arrays": {
+        "textures": {
+          "Array.tipos": [
+            "Texture.diamante",
+            "Texture.debris",
+            "Texture.esmeralda",
+            "Texture.oro",
+            "Texture.hierro",
+            "Texture.redstone",
+            "Texture.lapis",
+            "Texture.cobre",
+            "Texture.carbon",
+            "Texture.cuarzo",
+            "Texture.spawner",
+            "Texture.cofre",
+            "Texture.hostil",
+            "Texture.pacifico",
+            "Texture.jugador"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.tipos[q.property('titan:tipo')]"
+      ],
+      "ignore_lighting": true,
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "caja": "true"
+        }
+      ]
+    },
+    "controller.render.titan_xray_halo": {
+      "arrays": {
+        "textures": {
+          "Array.t": [
+            "Texture.halo_diamante",
+            "Texture.halo_debris",
+            "Texture.halo_esmeralda",
+            "Texture.halo_oro",
+            "Texture.halo_hierro",
+            "Texture.halo_redstone",
+            "Texture.halo_lapis",
+            "Texture.halo_cobre",
+            "Texture.halo_carbon",
+            "Texture.halo_cuarzo",
+            "Texture.halo_spawner",
+            "Texture.halo_cofre",
+            "Texture.halo_hostil",
+            "Texture.halo_pacifico",
+            "Texture.halo_jugador"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.halo"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "halo": "q.property('titan:tipo') < 12"
+        }
+      ],
+      "textures": [
+        "Array.t[math.min(q.property('titan:tipo'), 14)]"
+      ],
+      "ignore_lighting": true
+    },
+    "controller.render.titan_xray_icono": {
+      "arrays": {
+        "textures": {
+          "Array.t": [
+            "Texture.icono_diamante",
+            "Texture.icono_debris",
+            "Texture.icono_esmeralda",
+            "Texture.icono_oro",
+            "Texture.icono_hierro",
+            "Texture.icono_redstone",
+            "Texture.icono_lapis",
+            "Texture.icono_cobre",
+            "Texture.icono_carbon",
+            "Texture.icono_cuarzo",
+            "Texture.icono_spawner",
+            "Texture.icono_cofre"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.icono"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "icono": "q.property('titan:tipo') < 12"
+        }
+      ],
+      "textures": [
+        "Array.t[math.min(q.property('titan:tipo'), 11)]"
+      ],
+      "ignore_lighting": true
+    }
+  }
+}

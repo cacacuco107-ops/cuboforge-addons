@@ -1,0 +1,103 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:trader_llama",
+   "materials": {
+    "default": "llama",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "creamy": "textures/entity/llama/llama_creamy",
+    "white": "textures/entity/llama/llama_white",
+    "brown": "textures/entity/llama/llama_brown",
+    "gray": "textures/entity/llama/llama_gray",
+    "decor_none": "textures/entity/llama/decor/decor_none",
+    "decor_white": "textures/entity/llama/decor/decor_white",
+    "decor_orange": "textures/entity/llama/decor/decor_orange",
+    "decor_magenta": "textures/entity/llama/decor/decor_magenta",
+    "decor_light_blue": "textures/entity/llama/decor/decor_light_blue",
+    "decor_yellow": "textures/entity/llama/decor/decor_yellow",
+    "decor_lime": "textures/entity/llama/decor/decor_lime",
+    "decor_pink": "textures/entity/llama/decor/decor_pink",
+    "decor_gray": "textures/entity/llama/decor/decor_gray",
+    "decor_silver": "textures/entity/llama/decor/decor_silver",
+    "decor_cyan": "textures/entity/llama/decor/decor_cyan",
+    "decor_purple": "textures/entity/llama/decor/decor_purple",
+    "decor_blue": "textures/entity/llama/decor/decor_blue",
+    "decor_brown": "textures/entity/llama/decor/decor_brown",
+    "decor_green": "textures/entity/llama/decor/decor_green",
+    "decor_red": "textures/entity/llama/decor/decor_red",
+    "decor_black": "textures/entity/llama/decor/decor_black",
+    "decor_wandering_trader": "textures/entity/llama/decor/trader_llama_decor",
+    "baby_creamy": "textures/entity/llama/llama_creamy_baby",
+    "baby_white": "textures/entity/llama/llama_white_baby",
+    "baby_brown": "textures/entity/llama/llama_brown_baby",
+    "baby_gray": "textures/entity/llama/llama_gray_baby",
+    "baby_decor_wandering_trader": "textures/entity/llama/trader_llama_baby",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "geometry": {
+    "default": "geometry.llama.v1.8",
+    "baby": "geometry.llama.baby",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "animations": {
+    "setup": "animation.llama.setup",
+    "walk": "animation.quadruped.walk",
+    "look_at_target": "animation.common.look_at_target",
+    "baby_transform": "animation.llama.baby_transform",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "animation_controllers": [
+    {
+     "move": "controller.animation.llama.move"
+    },
+    {
+     "tb_vida_c": "controller.animation.titan_vida"
+    }
+   ],
+   "render_controllers": [
+    "controller.render.llama.v2",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "spawn_egg": {
+    "texture": "spawn_egg_trader_llama"
+   },
+   "scripts": {
+    "scale": "query.is_baby ? 2.0 : 1.0",
+    "pre_animation": [
+     "v.tb_y = 33.9;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "Eternal Companions",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "sa_copper_wolf_armor": {
+      "textures": "textures/items/sa_copper_wolf_armor"
+    },
+    "sa_stone_wolf_armor": {
+      "textures": "textures/items/sa_stone_wolf_armor"
+    },
+    "sa_iron_wolf_armor": {
+      "textures": "textures/items/sa_iron_wolf_armor"
+    },
+    "sa_diamond_wolf_armor": {
+      "textures": "textures/items/sa_diamond_wolf_armor"
+    },
+    "sa_netherite_wolf_armor": {
+      "textures": "textures/items/sa_netherite_wolf_armor"
+    },
+    "sa_config_book": {
+      "textures": "textures/items/sa_config_book"
+    }
+  }
+}

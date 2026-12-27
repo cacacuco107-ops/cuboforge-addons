@@ -1,0 +1,12 @@
+{
+ "resource_pack_name": "np",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "np_casa": {
+   "textures": "textures/items/np_casa"
+  },
+  "np_tumba": {
+   "textures": "textures/items/np_tumba"
+  }
+ }
+}

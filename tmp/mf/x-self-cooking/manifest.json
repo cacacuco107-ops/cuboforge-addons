@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Self-cooking of minerals",
+    "description": "Los minerales salen fundidos al minarlos",
+    "uuid": "05cb1b9f-bb18-46cf-8b59-876b2c112719",
+    "version": [1, 1, 1],
+    "min_engine_version": [1, 26, 70]
+  },
+  "modules": [
+    { "type": "script", "language": "javascript", "entry": "scripts/main.js", "uuid": "0a809ca5-ebb0-4460-a5e9-42e63d7d33e1", "version": [1, 1, 1] }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.0.0" }
+  ],
+  "metadata": { "product_type": "addon" }
+}

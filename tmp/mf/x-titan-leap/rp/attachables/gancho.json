@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "titan:gancho",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/models/gancho"
+      },
+      "geometry": {
+        "default": "geometry.titan_gancho"
+      },
+      "animations": {
+        "primera": "animation.titan_gancho.primera",
+        "tercera": "animation.titan_gancho.tercera",
+        "mover": "animation.titan_gancho.mover"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "primera": "c.is_first_person"
+          },
+          {
+            "tercera": "!c.is_first_person"
+          },
+          "mover"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_alas"
+      ]
+    }
+  }
+}

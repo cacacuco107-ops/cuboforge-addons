@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "titan:alas",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/models/alas"
+      },
+      "geometry": {
+        "default": "geometry.titan_alas"
+      },
+      "animations": {
+        "aleteo": "animation.titan_alas.aleteo"
+      },
+      "scripts": {
+        "animate": [
+          "aleteo"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_alas"
+      ]
+    }
+  }
+}

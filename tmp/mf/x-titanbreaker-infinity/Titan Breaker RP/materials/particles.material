@@ -1,0 +1,8 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "titan_wp_alpha:particles_alpha": {
+      "depthFunc": "Always"
+    }
+  }
+}

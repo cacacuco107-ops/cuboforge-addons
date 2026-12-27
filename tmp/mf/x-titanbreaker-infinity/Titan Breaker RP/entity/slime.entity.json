@@ -1,0 +1,78 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:slime",
+   "materials": {
+    "default": "slime",
+    "outer": "slime_outer",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/slime/slime",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "geometry": {
+    "default": "geometry.slime",
+    "armor": "geometry.slime.armor",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.squish_factor = (query.previous_squish_value + (query.current_squish_value - query.previous_squish_value) * query.frame_alpha);",
+     "variable.bounce = 1 / ((variable.squish_factor / (query.variant * 0.5 + 1)) + 1);",
+     "variable.horizontal_scale_amount = variable.bounce * query.variant;",
+     "variable.vertical_scale_amount = (1 / variable.bounce) * query.variant;",
+     "v.tb_y = 37.3;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ],
+    "scaleX": "variable.horizontal_scale_amount",
+    "scaleY": "variable.vertical_scale_amount",
+    "scaleZ": "variable.horizontal_scale_amount"
+   },
+   "render_controllers": [
+    "controller.render.slime",
+    "controller.render.slime_armor",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "spawn_egg": {
+    "texture": "spawn_egg_slime"
+   },
+   "animations": {
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "animation_controllers": [
+    {
+     "tb_vida_c": "controller.animation.titan_vida"
+    }
+   ]
+  }
+ }
+}

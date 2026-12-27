@@ -1,0 +1,414 @@
+{
+  "namespace": "titan_ap",
+  "arrow_up_content": {
+    "type": "image",
+    "texture": "textures/ui/titan_arrow_up",
+    "size": [
+      12,
+      12
+    ],
+    "layer": 3
+  },
+  "arrow_down_content": {
+    "type": "image",
+    "texture": "textures/ui/titan_arrow_down",
+    "size": [
+      12,
+      12
+    ],
+    "layer": 3
+  },
+  "glow_up": {
+    "type": "image",
+    "texture": "textures/ui/titan_on_glow",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 14,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "titan_ap_up_v",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "glow_down": {
+    "type": "image",
+    "texture": "textures/ui/titan_on_glow",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 14,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "titan_ap_down_v",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "slot_button@common.container_slot_button_prototype": {
+    "layer": 6,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.container_auto_place",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.container_auto_place",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.controller_select",
+        "to_button_id": "button.container_auto_place",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_secondary_select",
+        "to_button_id": "button.container_auto_place",
+        "mapping_type": "pressed"
+      }
+    ]
+  },
+  "slot_ref_up": {
+    "type": "collection_panel",
+    "$item_collection_name|default": "",
+    "$titan_ap_inv|default": false,
+    "ignored": "(not ($titan_ap_active and (($titan_ap_inv and ($item_collection_name = 'inventory_items')) or ((not $titan_ap_inv) and ($item_collection_name = 'container_items')))))",
+    "factory": {
+      "name": "titan_ap_slot_up_",
+      "control_name": "titan_ap.slot_button",
+      "max_children_size": 1
+    },
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "$titan_ap_up_src",
+        "source_property_name": "(#toggle_state * 1)",
+        "target_property_name": "#collection_length"
+      }
+    ],
+    "$titan_ap_up_src|default": "titan_ap_ref_up"
+  },
+  "slot_ref_down": {
+    "type": "collection_panel",
+    "$item_collection_name|default": "",
+    "$titan_ap_inv|default": false,
+    "ignored": "(not ($titan_ap_active and (($titan_ap_inv and ($item_collection_name = 'hotbar_items')) or ((not $titan_ap_inv) and (($item_collection_name = 'inventory_items') or ($item_collection_name = 'hotbar_items') or ($item_collection_name = 'combined_hotbar_and_inventory_items'))))))",
+    "factory": {
+      "name": "titan_ap_slot_down_",
+      "control_name": "titan_ap.slot_button",
+      "max_children_size": 1
+    },
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "$titan_ap_down_src",
+        "source_property_name": "(#toggle_state * 1)",
+        "target_property_name": "#collection_length"
+      }
+    ],
+    "$titan_ap_down_src|default": "titan_ap_ref_down"
+  },
+  "btn_toggle": {
+    "type": "toggle",
+    "size": [
+      20,
+      20
+    ],
+    "$toggle_name|default": "titan_ap_toggle_x",
+    "$button_content|default": "titan_ap.arrow_up_content",
+    "toggle_name": "$toggle_name",
+    "toggle_default_state": false,
+    "checked_control": "on_state",
+    "unchecked_control": "off_state",
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.menu_select",
+        "mapping_type": "focused"
+      }
+    ],
+    "controls": [
+      {
+        "off_state": {
+          "type": "image",
+          "texture": "textures/ui/titan_btn_off",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "controls": [
+            {
+              "icon@$button_content": {
+                "anchor_from": "center",
+                "anchor_to": "center"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "off_hover": {
+          "type": "image",
+          "texture": "textures/ui/titan_btn_off",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "controls": [
+            {
+              "icon@$button_content": {
+                "anchor_from": "center",
+                "anchor_to": "center"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "on_state": {
+          "type": "image",
+          "texture": "textures/ui/titan_btn_on",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "controls": [
+            {
+              "icon@$button_content": {
+                "anchor_from": "center",
+                "anchor_to": "center"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "on_hover": {
+          "type": "image",
+          "texture": "textures/ui/titan_btn_on",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "controls": [
+            {
+              "icon@$button_content": {
+                "anchor_from": "center",
+                "anchor_to": "center"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "checked_hover_control": "on_hover",
+    "unchecked_hover_control": "off_hover",
+    "radio_toggle_group": false
+  },
+  "up_inv@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_up",
+    "$button_content": "titan_ap.arrow_up_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "top_right",
+    "anchor_to": "top_left",
+    "offset": [
+      2,
+      8
+    ]
+  },
+  "glow_up_inv@titan_ap.glow_up": {
+    "anchor_from": "top_right",
+    "anchor_to": "top_left",
+    "offset": [
+      2,
+      8
+    ]
+  },
+  "down_inv@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_down",
+    "$button_content": "titan_ap.arrow_down_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "top_right",
+    "anchor_to": "top_left",
+    "offset": [
+      2,
+      30
+    ]
+  },
+  "glow_down_inv@titan_ap.glow_down": {
+    "anchor_from": "top_right",
+    "anchor_to": "top_left",
+    "offset": [
+      2,
+      30
+    ]
+  },
+  "up_chest@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_up",
+    "$button_content": "titan_ap.arrow_up_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "top_left",
+    "anchor_to": "top_right",
+    "offset": [
+      -2,
+      8
+    ]
+  },
+  "glow_up_chest@titan_ap.glow_up": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_right",
+    "offset": [
+      -2,
+      8
+    ]
+  },
+  "down_chest@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_down",
+    "$button_content": "titan_ap.arrow_down_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "top_left",
+    "anchor_to": "top_right",
+    "offset": [
+      -2,
+      30
+    ]
+  },
+  "glow_down_chest@titan_ap.glow_down": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_right",
+    "offset": [
+      -2,
+      30
+    ]
+  },
+  "up_pocket@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_up",
+    "$button_content": "titan_ap.arrow_up_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "left_middle",
+    "anchor_to": "right_middle",
+    "offset": [
+      -2,
+      -11
+    ],
+    "$titan_ap_chest|default": false,
+    "ignored": "(not $titan_ap_chest)"
+  },
+  "glow_up_pocket@titan_ap.glow_up": {
+    "anchor_from": "left_middle",
+    "anchor_to": "right_middle",
+    "offset": [
+      -2,
+      -11
+    ],
+    "$titan_ap_chest|default": false,
+    "ignored": "(not $titan_ap_chest)"
+  },
+  "down_pocket@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_down",
+    "$button_content": "titan_ap.arrow_down_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "left_middle",
+    "anchor_to": "right_middle",
+    "offset": [
+      -2,
+      11
+    ],
+    "$titan_ap_chest|default": false,
+    "ignored": "(not $titan_ap_chest)"
+  },
+  "glow_down_pocket@titan_ap.glow_down": {
+    "anchor_from": "left_middle",
+    "anchor_to": "right_middle",
+    "offset": [
+      -2,
+      11
+    ],
+    "$titan_ap_chest|default": false,
+    "ignored": "(not $titan_ap_chest)"
+  },
+  "up_invpocket@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_up",
+    "$button_content": "titan_ap.arrow_up_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "right_middle",
+    "anchor_to": "left_middle",
+    "offset": [
+      2,
+      0
+    ]
+  },
+  "glow_up_invpocket@titan_ap.glow_up": {
+    "anchor_from": "right_middle",
+    "anchor_to": "left_middle",
+    "offset": [
+      2,
+      0
+    ]
+  },
+  "down_invpocket@titan_ap.btn_toggle": {
+    "$toggle_name": "titan_ap_down",
+    "$button_content": "titan_ap.arrow_down_content",
+    "size": [
+      20,
+      20
+    ],
+    "layer": 10,
+    "anchor_from": "right_middle",
+    "anchor_to": "left_middle",
+    "offset": [
+      24,
+      0
+    ]
+  },
+  "glow_down_invpocket@titan_ap.glow_down": {
+    "anchor_from": "right_middle",
+    "anchor_to": "left_middle",
+    "offset": [
+      24,
+      0
+    ]
+  }
+}

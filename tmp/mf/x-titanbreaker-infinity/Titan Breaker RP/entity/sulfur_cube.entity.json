@@ -1,0 +1,95 @@
+{
+ "format_version": "1.26.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:sulfur_cube",
+   "materials": {
+    "default": "sulfur_cube",
+    "outer": "sulfur_cube_outer",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/sulfur_cube/sulfur_cube_inner",
+    "small": "textures/entity/sulfur_cube/sulfur_cube_inner_small",
+    "tnt": "textures/entity/sulfur_cube/sulfur_cube_tnt",
+    "outer": "textures/entity/sulfur_cube/sulfur_cube_outer",
+    "outer_small": "textures/entity/sulfur_cube/sulfur_cube_outer_small",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "geometry": {
+    "default": "geometry.sulfur_cube",
+    "small": "geometry.sulfur_cube.small",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.squish_factor = (query.previous_squish_value + (query.current_squish_value - query.previous_squish_value) * query.frame_alpha);",
+     "variable.bounce = 1 / ((variable.squish_factor / (query.variant * 0.5 + 1)) + 1);",
+     "variable.horizontal_scale_amount = variable.bounce;",
+     "variable.vertical_scale_amount = 1 / variable.bounce;",
+     "variable.has_absorbed_block = query.property('minecraft:sulfur_cube_archetype') != 'none';",
+     "variable.has_absorbed_tnt = query.is_item_name_any('slot.weapon.mainhand', 'minecraft:tnt');",
+     "variable.is_primed = query.fuse_time >= 0;",
+     "variable.fuse_time = query.fuse_time - query.frame_alpha + 1;",
+     "variable.swelling_scale = variable.is_primed ? (1 + math.pow(math.clamp(1 - (variable.fuse_time / 10), 0, 1), 4) * 0.3) : 1;",
+     "variable.is_flashing = variable.is_primed && math.mod(math.floor(query.fuse_time / 5), 2) == 0;",
+     "variable.y_offset = query.is_invisible ? -1.05 : 0.0;",
+     "v.tb_y = 19.7;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ],
+    "animate": [
+     "sulfur_cube_offset_controller",
+     "sulfur_cube_swelling_controller",
+     "tb_vida"
+    ],
+    "scaleX": "variable.horizontal_scale_amount",
+    "scaleY": "variable.vertical_scale_amount",
+    "scaleZ": "variable.horizontal_scale_amount",
+    "hide_held_items": "variable.has_absorbed_tnt"
+   },
+   "render_controllers": [
+    "controller.render.sulfur_cube",
+    "controller.render.sulfur_cube_outer",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "animations": {
+    "sulfur_cube_offset": "animation.sulfur_cube.offset",
+    "sulfur_cube_offset_controller": "controller.animation.sulfur_cube.offset",
+    "sulfur_cube_swelling": "animation.sulfur_cube.swelling",
+    "sulfur_cube_swelling_controller": "controller.animation.sulfur_cube.swelling",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "spawn_egg": {
+    "texture": "spawn_egg_sulfur_cube"
+   },
+   "held_item_scale": 2.678
+  }
+ }
+}

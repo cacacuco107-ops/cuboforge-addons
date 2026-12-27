@@ -1,0 +1,57 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Nunca Perdido BP",
+  "description": "Luz, guías y tumba",
+  "uuid": "142f0244-b8f5-4d53-bbab-2c6a21a2855e",
+  "version": [
+   1,
+   7,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   30
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "460c8b6c-f4de-4ac3-8a61-49996e56de0b",
+   "version": [
+    1,
+    7,
+    0
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "entry": "scripts/main.js",
+   "uuid": "3f843e04-b800-44d9-ace4-d951d5c48996",
+   "version": [
+    1,
+    7,
+    0
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.8.0"
+  },
+  {
+   "uuid": "11772c57-12f2-440b-8d81-7cc9dd069daa",
+   "version": [
+    1,
+    7,
+    0
+   ]
+  }
+ ],
+ "metadata": {
+  "product_type": "addon"
+ }
+}

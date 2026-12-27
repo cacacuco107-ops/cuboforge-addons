@@ -1,0 +1,238 @@
+{
+ "namespace": "hud",
+ "root_panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "tb_inv_dato@hud.tb_inv_dato": {}
+     },
+     {
+      "tb_inv@hud.tb_inv": {}
+     },
+     {
+      "tb_mira_cruz@hud.tb_mira_cruz": {}
+     },
+     {
+      "tb_mira_punto@hud.tb_mira_punto": {}
+     },
+     {
+      "tb_mira_circulo@hud.tb_mira_circulo": {}
+     },
+     {
+      "tb_mira_abierta@hud.tb_mira_abierta": {}
+     }
+    ]
+   }
+  ]
+ },
+ "tb_inv_cell": {
+  "type": "panel",
+  "size": [
+   18,
+   18
+  ],
+  "controls": [
+   {
+    "fondo": {
+     "type": "image",
+     "texture": "textures/ui/Black",
+     "alpha": 0.35,
+     "size": [
+      17,
+      17
+     ]
+    }
+   },
+   {
+    "objeto": {
+     "type": "panel",
+     "size": [
+      16,
+      16
+     ],
+     "layer": 1,
+     "$item_collection_name": "hotbar_items",
+     "$durability_bar_required": true,
+     "$stack_count_required": true,
+     "controls": [
+      {
+       "item@common.item_renderer": {
+        "size": [
+         16,
+         16
+        ],
+        "layer": 1
+       }
+      },
+      {
+       "dur@common.durability_bar": {
+        "layer": 2
+       }
+      },
+      {
+       "num@common.stack_count_label": {
+        "layer": 3
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "bindings": [
+   {
+    "binding_type": "collection_details",
+    "binding_collection_name": "hotbar_items"
+   }
+  ]
+ },
+ "tb_inv": {
+  "type": "panel",
+  "size": [
+   162,
+   54
+  ],
+  "anchor_from": "top_right",
+  "anchor_to": "top_right",
+  "offset": [
+   -4,
+   4
+  ],
+  "clips_children": true,
+  "controls": [
+   {
+    "rejilla": {
+     "type": "grid",
+     "size": [
+      162,
+      72
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      -18
+     ],
+     "grid_dimensions": [
+      9,
+      4
+     ],
+     "grid_item_template": "hud.tb_inv_cell",
+     "collection_name": "hotbar_items"
+    }
+   }
+  ],
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "tb_inv_dato",
+    "resolve_sibling_scope": true,
+    "source_property_name": "(not ((#preservado - ':i1') = #preservado))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "tb_inv_dato": {
+  "type": "panel",
+  "size": [
+   0,
+   0
+  ],
+  "property_bag": {
+   "#preservado": ""
+  },
+  "bindings": [
+   {
+    "binding_name": "#hud_title_text_string"
+   },
+   {
+    "binding_name": "#hud_title_text_string",
+    "binding_name_override": "#preservado",
+    "binding_condition": "visibility_changed"
+   },
+   {
+    "binding_type": "view",
+    "source_property_name": "((not (#hud_title_text_string = #preservado)) and (not ((#hud_title_text_string - 'tbui:') = #hud_title_text_string)))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "tb_mira_cruz": {
+  "type": "image",
+  "texture": "textures/ui/tb_miras/cruz",
+  "size": [
+   15,
+   15
+  ],
+  "anchor_from": "center",
+  "anchor_to": "center",
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "tb_inv_dato",
+    "resolve_sibling_scope": true,
+    "source_property_name": "((#preservado = '') or (not ((#preservado - ':m1') = #preservado)))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "tb_mira_punto": {
+  "type": "image",
+  "texture": "textures/ui/tb_miras/punto",
+  "size": [
+   15,
+   15
+  ],
+  "anchor_from": "center",
+  "anchor_to": "center",
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "tb_inv_dato",
+    "resolve_sibling_scope": true,
+    "source_property_name": "(not ((#preservado - ':m2') = #preservado))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "tb_mira_circulo": {
+  "type": "image",
+  "texture": "textures/ui/tb_miras/circulo",
+  "size": [
+   15,
+   15
+  ],
+  "anchor_from": "center",
+  "anchor_to": "center",
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "tb_inv_dato",
+    "resolve_sibling_scope": true,
+    "source_property_name": "(not ((#preservado - ':m3') = #preservado))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "tb_mira_abierta": {
+  "type": "image",
+  "texture": "textures/ui/tb_miras/abierta",
+  "size": [
+   15,
+   15
+  ],
+  "anchor_from": "center",
+  "anchor_to": "center",
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "tb_inv_dato",
+    "resolve_sibling_scope": true,
+    "source_property_name": "(not ((#preservado - ':m4') = #preservado))",
+    "target_property_name": "#visible"
+   }
+  ]
+ }
+}

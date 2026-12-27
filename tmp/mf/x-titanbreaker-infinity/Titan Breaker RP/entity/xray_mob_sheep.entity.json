@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "titan:xray_mob_sheep",
+      "materials": {
+        "default": "titan_xray_opaco"
+      },
+      "textures": {
+        "default": "textures/entity/sheep/sheep"
+      },
+      "geometry": {
+        "default": "geometry.sheep.v1.8"
+      },
+      "animations": {
+        "andar": "animation.titan_mob.andar",
+        "setup": "animation.sheep.setup.v2"
+      },
+      "scripts": {
+        "scale": "q.property('titan:escala')",
+        "animate": [
+          "andar",
+          "setup"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.titan_xray_mob"
+      ]
+    }
+  }
+}

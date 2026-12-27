@@ -1,0 +1,6 @@
+item.sa:copper_wolf_armor=Armadura de lobo de Cobre\n§9+3 de daño de ataque\n§9Descarga eléctrica (lentitud)\n§9+4 de protección de armadura
+item.sa:stone_wolf_armor=Armadura de lobo de Piedra\n§9+4 de daño de ataque\n§9Ilumina el área a su alrededor\n§9+4 de protección de armadura
+item.sa:iron_wolf_armor=Armadura de lobo de Hierro\n§9+6 de daño de ataque\n§9+1 XP al golpear\n§9Golpe en llamas\n§9+6 de protección de armadura
+item.sa:diamond_wolf_armor=Armadura de lobo de Diamante\n§9+8 de daño de ataque\n§9+4 de repulsión de ataque\n§9Wither y golpe en área\n§9+8 de protección de armadura
+item.sa:netherite_wolf_armor=Armadura de lobo de Netherita\n§9+10 de daño de ataque\n§9Resistencia al fuego\n§9Wither, debilidad y explosión\n§9+10 de protección de armadura
+item.sa:config_book=§6Libro de configuración\n§9Click derecho para activar o apagar funciones

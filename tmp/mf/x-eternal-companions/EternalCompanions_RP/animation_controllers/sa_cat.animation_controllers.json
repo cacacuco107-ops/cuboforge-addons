@@ -1,0 +1,78 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.sa.cat_pose": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "sa_loaf": "query.is_sitting && !query.is_baby && variable.sa_phase >= 30 && variable.sa_phase < 55"
+            },
+            {
+              "sa_biscuits": "query.is_sitting && !query.is_baby && variable.sa_phase >= 55 && variable.sa_phase < 70"
+            },
+            {
+              "sa_sleep": "query.is_sitting && !query.is_baby && variable.sa_phase >= 70"
+            }
+          ],
+          "blend_transition": 0.4
+        },
+        "sa_loaf": {
+          "animations": [
+            "sa_loaf"
+          ],
+          "blend_transition": 0.4,
+          "blend_via_shortest_path": true,
+          "transitions": [
+            {
+              "default": "!(query.is_sitting && !query.is_baby) || variable.sa_phase < 30"
+            },
+            {
+              "sa_biscuits": "query.is_sitting && !query.is_baby && variable.sa_phase >= 55 && variable.sa_phase < 70"
+            },
+            {
+              "sa_sleep": "query.is_sitting && !query.is_baby && variable.sa_phase >= 70"
+            }
+          ]
+        },
+        "sa_biscuits": {
+          "animations": [
+            "sa_biscuits"
+          ],
+          "blend_transition": 0.4,
+          "blend_via_shortest_path": true,
+          "transitions": [
+            {
+              "default": "!(query.is_sitting && !query.is_baby) || variable.sa_phase < 30"
+            },
+            {
+              "sa_loaf": "query.is_sitting && !query.is_baby && variable.sa_phase >= 30 && variable.sa_phase < 55"
+            },
+            {
+              "sa_sleep": "query.is_sitting && !query.is_baby && variable.sa_phase >= 70"
+            }
+          ]
+        },
+        "sa_sleep": {
+          "animations": [
+            "sa_sleep"
+          ],
+          "blend_transition": 0.4,
+          "blend_via_shortest_path": true,
+          "transitions": [
+            {
+              "default": "!(query.is_sitting && !query.is_baby) || variable.sa_phase < 30"
+            },
+            {
+              "sa_loaf": "query.is_sitting && !query.is_baby && variable.sa_phase >= 30 && variable.sa_phase < 55"
+            },
+            {
+              "sa_biscuits": "query.is_sitting && !query.is_baby && variable.sa_phase >= 55 && variable.sa_phase < 70"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

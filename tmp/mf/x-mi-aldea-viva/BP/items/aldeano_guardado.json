@@ -1,0 +1,12 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": { "identifier": "mav:aldeano_guardado", "menu_category": { "category": "none" } },
+    "components": {
+      "minecraft:icon": "spawn_egg_villager",
+      "minecraft:display_name": { "value": "Aldeano guardado" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:glint": true
+    }
+  }
+}

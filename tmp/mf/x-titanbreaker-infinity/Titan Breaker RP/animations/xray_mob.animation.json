@@ -1,0 +1,132 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.titan_mob.andar": {
+      "loop": true,
+      "bones": {
+        "rightLeg": {
+          "rotation": [
+            "(math.cos(q.life_time * 400) * 35 * q.property('titan:andando'))",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "-(math.cos(q.life_time * 400) * 35 * q.property('titan:andando'))",
+            0,
+            0
+          ]
+        },
+        "leg0": {
+          "rotation": [
+            "(math.cos(q.life_time * 400) * 35 * q.property('titan:andando'))",
+            0,
+            0
+          ]
+        },
+        "leg1": {
+          "rotation": [
+            "-(math.cos(q.life_time * 400) * 35 * q.property('titan:andando'))",
+            0,
+            0
+          ]
+        },
+        "leg2": {
+          "rotation": [
+            "-(math.cos(q.life_time * 400) * 35 * q.property('titan:andando'))",
+            0,
+            0
+          ]
+        },
+        "leg3": {
+          "rotation": [
+            "(math.cos(q.life_time * 400) * 35 * q.property('titan:andando'))",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.titan_mob.arana": {
+      "loop": true,
+      "bones": {
+        "leg0": {
+          "rotation": [
+            0,
+            45,
+            -45
+          ]
+        },
+        "leg1": {
+          "rotation": [
+            0,
+            -45,
+            45
+          ]
+        },
+        "leg2": {
+          "rotation": [
+            0,
+            22.5,
+            -33
+          ]
+        },
+        "leg3": {
+          "rotation": [
+            0,
+            -22.5,
+            33
+          ]
+        },
+        "leg4": {
+          "rotation": [
+            0,
+            -22.5,
+            -33
+          ]
+        },
+        "leg5": {
+          "rotation": [
+            0,
+            22.5,
+            33
+          ]
+        },
+        "leg6": {
+          "rotation": [
+            0,
+            -45,
+            -45
+          ]
+        },
+        "leg7": {
+          "rotation": [
+            0,
+            45,
+            45
+          ]
+        }
+      }
+    },
+    "animation.titan_mob.zombi": {
+      "loop": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            -90,
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            -90,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

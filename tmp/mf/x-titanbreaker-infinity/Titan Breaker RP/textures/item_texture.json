@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "TitanBreaker",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "titan_control": {
+      "textures": "textures/items/titan_control"
+    },
+    "titan_ajustes": {
+      "textures": "textures/items/titan_ajustes"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Mi Aldea Viva BP v1.6.0",
+  "description": "Agáchate y usa un aldeano para abrir su menú.",
+  "uuid": "737deb31-1726-423d-a155-5500b5ffc66d",
+  "version": [
+   1,
+   6,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   50
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "b29f60c4-c420-437f-aa25-dc1d9ce015e6",
+   "version": [
+    1,
+    6,
+    0
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "uuid": "de123b47-0478-4906-a8e9-79aa14ee5f6f",
+   "version": [
+    1,
+    6,
+    0
+   ],
+   "entry": "scripts/main.js"
+  }
+ ],
+ "dependencies": [
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.0.0"
+  },
+  {
+   "module_name": "@minecraft/server-ui",
+   "version": "2.0.0"
+  },
+  {
+   "uuid": "6899450b-b028-4904-a011-8c7a31920e01",
+   "version": [
+    1,
+    6,
+    0
+   ]
+  }
+ ],
+ "metadata": {
+  "product_type": "addon"
+ }
+}

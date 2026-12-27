@@ -1,0 +1,103 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:axolotl",
+   "materials": {
+    "default": "axolotl",
+    "limbs": "axolotl_limbs",
+    "tb_vida": "entity_alphatest"
+   },
+   "textures": {
+    "blue": "textures/entity/axolotl/axolotl_blue",
+    "cyan": "textures/entity/axolotl/axolotl_cyan",
+    "gold": "textures/entity/axolotl/axolotl_gold",
+    "lucy": "textures/entity/axolotl/axolotl_lucy",
+    "wild": "textures/entity/axolotl/axolotl_wild",
+    "baby_blue": "textures/entity/axolotl/axolotl_blue_baby",
+    "baby_cyan": "textures/entity/axolotl/axolotl_cyan_baby",
+    "baby_gold": "textures/entity/axolotl/axolotl_gold_baby",
+    "baby_lucy": "textures/entity/axolotl/axolotl_lucy_baby",
+    "baby_wild": "textures/entity/axolotl/axolotl_wild_baby",
+    "tb_corazon": "textures/ui/heart",
+    "tb_b0": "textures/entity/tb_vida/b0",
+    "tb_b1": "textures/entity/tb_vida/b1",
+    "tb_b2": "textures/entity/tb_vida/b2",
+    "tb_b3": "textures/entity/tb_vida/b3",
+    "tb_b4": "textures/entity/tb_vida/b4",
+    "tb_b5": "textures/entity/tb_vida/b5",
+    "tb_b6": "textures/entity/tb_vida/b6",
+    "tb_b7": "textures/entity/tb_vida/b7",
+    "tb_b8": "textures/entity/tb_vida/b8",
+    "tb_b9": "textures/entity/tb_vida/b9",
+    "tb_b10": "textures/entity/tb_vida/b10",
+    "tb_n0": "textures/entity/tb_vida/n0",
+    "tb_n1": "textures/entity/tb_vida/n1",
+    "tb_n2": "textures/entity/tb_vida/n2",
+    "tb_n3": "textures/entity/tb_vida/n3",
+    "tb_n4": "textures/entity/tb_vida/n4",
+    "tb_n5": "textures/entity/tb_vida/n5",
+    "tb_n6": "textures/entity/tb_vida/n6",
+    "tb_n7": "textures/entity/tb_vida/n7",
+    "tb_n8": "textures/entity/tb_vida/n8",
+    "tb_n9": "textures/entity/tb_vida/n9"
+   },
+   "geometry": {
+    "default": "geometry.axolotl",
+    "baby": "geometry.axolotl.baby",
+    "tb_vida": "geometry.titan_vida"
+   },
+   "animations": {
+    "idle_float": "animation.axolotl.idle_underwater",
+    "idle_floor": "animation.axolotl.idle_floor",
+    "idle_floor_water": "animation.axolotl.idle_floor_underwater",
+    "swim": "animation.axolotl.swim",
+    "walk_floor": "animation.axolotl.walk_floor",
+    "walk_floor_water": "animation.axolotl.walk_floor_underwater",
+    "play_dead": "animation.axolotl.play_dead",
+    "swim_angle": "animation.axolotl.swim_angle",
+    "look_at_target": "animation.common.look_at_target",
+    "baby_idle_floor": "animation.axolotl.baby_idle_floor",
+    "baby_idle_floor_water": "animation.axolotl.baby_idle_floor_underwater",
+    "baby_idle_float": "animation.axolotl.baby_idle_underwater",
+    "baby_swim": "animation.axolotl.baby_swim",
+    "baby_walk_floor": "animation.axolotl.baby_walk_floor",
+    "baby_walk_floor_water": "animation.axolotl.baby_walk_floor_underwater",
+    "tb_vida": "animation.titan_vida.mirar"
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.moving = query.ground_speed > 0 || query.vertical_speed > 0;",
+     "variable.pitch = query.body_x_rotation;",
+     "v.tb_y = 10.7;",
+     "v.tb_h = math.ceil(q.health);",
+     "v.tb_c = v.tb_h >= 100 ? 3 : (v.tb_h >= 10 ? 2 : 1);",
+     "v.tb_ver = !(v.tb_ocultar ?? 0) && q.distance_from_camera < 16;"
+    ],
+    "scale": "query.is_baby ? 2.0 : 1.0"
+   },
+   "animation_controllers": [
+    {
+     "general": "controller.animation.axolotl.general"
+    },
+    {
+     "move": "controller.animation.axolotl.move.v2"
+    },
+    {
+     "tb_vida_c": "controller.animation.titan_vida"
+    }
+   ],
+   "render_controllers": [
+    "controller.render.axolotl.v2",
+    "controller.render.tb_barra",
+    "controller.render.tb_corazon",
+    "controller.render.tb_d1",
+    "controller.render.tb_d2",
+    "controller.render.tb_d3"
+   ],
+   "spawn_egg": {
+    "texture": "spawn_egg_axolotl"
+   }
+  }
+ }
+}

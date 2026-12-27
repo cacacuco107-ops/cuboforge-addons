@@ -1,0 +1,19 @@
+{
+  "namespace": "stonecutter",
+  "arrow_icon": {
+    "controls": [
+      {
+        "stonecutter_quick_craft_button@titan_qc.stonecutter_quick_craft_button": {
+          "size": [
+            26,
+            26
+          ],
+          "offset": [
+            4,
+            7
+          ]
+        }
+      }
+    ]
+  }
+}
