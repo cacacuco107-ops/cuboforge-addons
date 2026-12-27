@@ -1,0 +1,8 @@
+name = "cuboforge"
+compatibility_date = "2026-11-22"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cuboforge-downloads"
+database_id = "f3c068cc-bd82-4d45-9ef8-756d0b7f8e7c"
